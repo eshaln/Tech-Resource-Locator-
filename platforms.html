@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>Platforms | Tech Resources Locator</title>
+    <script src="platforms.js" defer></script>
 
     <link rel="stylesheet" href="style.css" />
 
@@ -55,6 +56,24 @@
     ========================================================== -->
 
     <main class="platform-directory-main">
+      <div class="directory-filters" role="search" aria-label="Platforms" hidden>
+        <label>Search platforms
+          <input type="search" placeholder="Try Python or SQL" />
+        </label>
+        <label>Category
+          <select id="category"><option value="">All categories</option></select>
+        </label>
+        <label>Skill level
+          <select id="level">
+            <option value="">All levels</option>
+            <option>Beginner</option>
+            <option>Intermediate</option>
+            <option>Advanced</option>
+          </select>
+        </label>
+        <button type="button">Clear filters</button>
+        <p role="status"></p>
+      </div>
       <!-- =======================================================
            AI AND MACHINE LEARNING
       ======================================================== -->
