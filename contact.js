@@ -3,6 +3,11 @@ const message = document.getElementById("form-message");
 
 form.addEventListener("submit", async function (event) {
     event.preventDefault();
+    const submit = form.querySelector('button[type="submit"]');
+    if (submit.disabled) return;
+    submit.disabled = true;
+    message.style.color = "";
+    message.textContent = "Sending…";
 
     const formData = new FormData(form);
 
@@ -28,5 +33,7 @@ form.addEventListener("submit", async function (event) {
     } catch (error) {
         message.textContent = "Something went wrong. Please try again.";
         message.style.color = "red";
+    } finally {
+        submit.disabled = false;
     }
 });
