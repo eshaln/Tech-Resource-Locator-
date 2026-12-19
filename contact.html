@@ -13,23 +13,26 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     />
+    <link rel="stylesheet" href="catalog.css" />
   </head>
   <body>
-    <nav>
-      <h1 id="nav-heading">Tech Resources Locator</h1>
-
+    <a class="skip" href="#main">Skip to content</a>
+    <nav class="site">
+      <a class="brand" href="index.html">Tech Resources Locator</a>
       <div class="nav-menu">
         <a href="index.html">Home</a>
         <a href="categories.html">Categories</a>
         <a href="platforms.html">Platforms</a>
         <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+        <a href="submit.html">Submit a resource</a>
       </div>
     </nav>
+    <main id="main">
      <div class="contact-hero">
-      <h1>Contact & Resource Submission</h1>
+      <h1>Contact us</h1>
       <p>
-        Have a question or want to submit a resource?<br />
+        Have a question? Use this form or <a href="submit.html" style="color:#98f5bd">suggest a resource</a>.<br />
         Fill out the form below and we'll get back to you as soon as possible!
       </p>
       </div>
@@ -83,7 +86,7 @@
         <div class="faq-item">
           <details>
           <summary>How can I submit a resource?</summary>
-          <p>You can submit a resource by filling out the form on this page.</p>
+          <p>Use the <a href="submit.html" style="color:#98f5bd">resource suggestion form</a>.</p>
         </details>
             
         <details>
@@ -96,7 +99,8 @@
       </div>
     </div>
 
-   <footer>
+   </main>
+    <footer>
     <p>
           &copy; 2026 Tech Resources Locator. Built for developers, by
           developers.
