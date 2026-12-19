@@ -328,7 +328,8 @@ body {
 }
 
 .contact-info {
-  width: 450px;
+  width: 100%;
+  overflow-wrap: anywhere;
   padding: 30px;
   background-color: #1e293b;
   color: #f0f6fc;
@@ -373,7 +374,6 @@ body {
   gap: 10px;
   margin-top: 15px;
   width: 100%;
-  width: 450px;
   background-color: #1e293b;
   text-align: center;
   border-radius: 20px;
@@ -1039,7 +1039,7 @@ footer {
    ========================================================== */
 .resource-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
   gap: 25px;
 }
 
@@ -1146,7 +1146,7 @@ footer {
    ========================================================== */
 .support-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
   gap: 25px;
 }
 
@@ -1213,7 +1213,7 @@ footer {
 
 .platforms-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
   gap: 30px;
   width: 100%;
 }
@@ -1887,6 +1887,81 @@ nav {
 /* ==========================================================
    CATEGORY SECTION
    ========================================================== */
+
+.platform-directory-main [hidden] {
+  display: none;
+}
+
+.directory-filters {
+  display: grid;
+  grid-template-columns: 2fr 2fr 1fr auto;
+  align-items: end;
+  gap: 16px;
+  margin-bottom: 40px;
+  color: #d1d5db;
+  font-size: 14px;
+  color-scheme: dark;
+}
+
+.directory-filters label {
+  min-width: 0;
+}
+
+.directory-filters input,
+.directory-filters select,
+.directory-filters button {
+  width: 100%;
+  height: 46px;
+  margin: 6px 0 0;
+  padding: 0 12px;
+  border: 1px solid #42516a;
+  border-radius: 8px;
+  background: #172235;
+  color: #f0f6fc;
+  font: inherit;
+}
+
+.directory-filters button {
+  cursor: pointer;
+  border-color: #2ea043;
+}
+
+.directory-filters button:hover {
+  background: #176430;
+}
+
+.directory-filters p {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 900px) {
+  .contact-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contact-form, .contact-right {
+    width: 100%;
+    max-width: 550px;
+  }
+
+  nav.nav-bar, body nav {
+    height: auto;
+    flex-direction: column;
+    padding: 20px 12px;
+    gap: 16px;
+    text-align: center;
+  }
+
+  .directory-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .directory-card-top {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}
 
 .platform-category {
   margin-bottom: 80px;
