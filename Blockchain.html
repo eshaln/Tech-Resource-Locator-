@@ -3,105 +3,29 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
     <title>Blockchain | Tech Resources Locator</title>
-
-    <link rel="stylesheet" href="style.css" />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="stylesheet" href="catalog.css" />
+    <script defer src="resources.js"></script>
+    <script defer src="catalog.js"></script>
   </head>
-
-  <body class="platforms-page">
-    <!-- =========================================================
-         NAVIGATION
-    ========================================================== -->
-
-    <nav class="nav-bar">
-      <div id="nav-heading">Tech Resources Locator</div>
-
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <nav class="site">
+      <a class="brand" href="index.html">Tech Resources Locator</a>
       <div class="nav-menu">
         <a href="index.html">Home</a>
         <a href="categories.html">Categories</a>
         <a href="platforms.html">Platforms</a>
         <a href="about.html">About</a>
         <a href="contact.html">Contact</a>
+        <a href="submit.html">Submit a resource</a>
       </div>
     </nav>
-
-    <!-- =========================================================
-         HERO
-    ========================================================== -->
-
-    <header class="platform-directory-hero">
-      <div class="platform-directory-hero-content">
-        <h1>Blockchain</h1>
-        <p>Explore Ethereum transactions, smart contracts and local testing.</p>
-      </div>
-    </header>
-
-    <main class="platform-directory-main">
-      <section class="platform-category">
-        <div class="platform-category-heading">
-          <div>
-            <h2>Learning resources</h2>
-            <p>Start with the first resource and work through the examples.</p>
-          </div>
-        </div>
-        <div class="platform-directory-grid">
-          <article class="directory-card">
-            <div class="directory-card-top">
-              <span class="directory-type">GUIDE</span>
-              <span class="directory-level">BEGINNER</span>
-            </div>
-            <h3>Ethereum Developer Docs</h3>
-            <p>Follow a transaction from an account to the network and learn what gas pays for.</p>
-            <div class="directory-tags"><span>Ethereum</span><span>Web3</span></div>
-            <a href="https://ethereum.org/en/developers/docs/intro-to-ethereum/" target="_blank" rel="noopener noreferrer"
-               class="directory-button" aria-label="Open Ethereum Developer Docs">Visit Platform &rarr;</a>
-          </article>
-          <article class="directory-card">
-            <div class="directory-card-top">
-              <span class="directory-type">GUIDE</span>
-              <span class="directory-level">INTERMEDIATE</span>
-            </div>
-            <h3>Solidity Smart Contracts</h3>
-            <p>Read a simple storage contract and trace how functions change its state.</p>
-            <div class="directory-tags"><span>Solidity</span><span>EVM</span></div>
-            <a href="https://docs.soliditylang.org/en/latest/introduction-to-smart-contracts.html" target="_blank" rel="noopener noreferrer"
-               class="directory-button" aria-label="Open Solidity Smart Contracts">Visit Platform &rarr;</a>
-          </article>
-          <article class="directory-card">
-            <div class="directory-card-top">
-              <span class="directory-type">LAB</span>
-              <span class="directory-level">INTERMEDIATE</span>
-            </div>
-            <h3>Remix IDE</h3>
-            <p>Compile a Solidity contract and run it in a virtual machine using simulated funds.</p>
-            <div class="directory-tags"><span>Testing</span><span>Smart contracts</span></div>
-            <a href="https://remix-ide.readthedocs.io/en/latest/" target="_blank" rel="noopener noreferrer"
-               class="directory-button" aria-label="Open Remix IDE">Visit Platform &rarr;</a>
-          </article>
-        </div>
-      </section>
-
-      <section class="platform-discovery">
-        <span class="platform-hero-label">PRACTICE PROJECT</span>
-        <h2>Build a voting contract</h2>
-        <p>Use the Remix virtual machine with test accounts. Record votes for two options, reject a second vote from the same address and check the final totals.</p>
-        <a href="categories.html" class="platform-discovery-button">Explore Categories &rarr;</a>
-      </section>
+    <main id="main" data-view="directory" data-topic="blockchain">
+      <h1>Blockchain</h1>
+      <p>Loading the directory requires JavaScript and the local catalog.
+        <a href="resources.js">Read the data</a> or <a href="contact.html">contact the team</a>.</p>
     </main>
-
-    <footer class="home-footer">
-      <p>
-        &copy; 2026 Tech Resources Locator. Built for developers, by developers.
-      </p>
-    </footer>
+    <footer class="home-footer">&copy; 2026 Tech Resources Locator. Built for developers, by developers.</footer>
   </body>
 </html>
