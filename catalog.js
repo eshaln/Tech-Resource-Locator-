@@ -54,6 +54,15 @@
     data-id="${item.id}" aria-pressed="${state[key].includes(item.id)}">${state[key].includes(item.id) ? active : label}</button>`;
   const visit = (item, label) => `<a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer"
     data-visit="${item.id}">${esc(label)} ↗</a>`;
+  const icons = {
+    cs: '💻', languages: '⌨️', dsa: '🧩', math: '📐', linux: '🐧', network: '📡',
+    web: '🌐', mobile: '📱', backend: '⚙️', game: '🎮', software: '🛠️', writing: '✍️',
+    ai: '🧠', science: '📊', data: '🔄', db: '🗃️', cloud: '☁️', system: '🏗️',
+    cyber: '🛡️', blockchain: '🔗', fintech: '💳', iot: '📶', robotics: '🤖',
+    design: '🎨', graphics: '🖼️', testing: '🧪', git: '🌿', projects: '🚀',
+    tools: '🔧', assets: '📦', books: '📚', datasets: '📋', students: '🎓'
+  };
+  const icon = symbol => `<span class="graphic" aria-hidden="true" data-icon="${symbol}"></span>`;
   function card(item) {
     const details = {
       Provider: item.provider, Format: item.format.join(' · '), Prerequisites: item.prerequisites || 'Check provider',
@@ -65,7 +74,7 @@
     return `<article class="entry">
       <div class="badges"><span data-price="${item.price}">${esc(item.price)}</span>
       ${item.openSource ? '<span>Open Source</span>' : ''}<span>${esc(item.type)}</span><span>${esc(item.level)}</span></div>
-      <h3>${esc(item.title)}</h3><p>${esc(item.description)}</p>
+      <h3>${icon(icons[item.categories[0]] || '📚')}${esc(item.title)}</h3><p>${esc(item.description)}</p>
       <small>${esc(item.provider)} · ${esc(item.format.join(' + '))}</small>
       ${item.warning || item.eligibility ? `<small class="notice">${esc(item.warning || item.eligibility)}</small>` : ''}
       <details><summary>Requirements and terms</summary><dl>${Object.entries(details)
@@ -104,8 +113,8 @@
   if (view === 'home') {
     main.innerHTML = heading('Tech Resources Locator', 'Find your next learning project',
       'Choose a skill, explore free material and track your progress in this browser.') +
-      `<div class="wrap"><p>${summary}</p>${start}<a class="primary" href="platforms.html">Explore platforms →</a>
-      <div id="resume"></div><h2>Featured Resources</h2>${grid(featured.map(id => byId.get(id)))}</div>`;
+      `<div class="wrap"><p>${summary}</p>${start}<a class="primary" href="platforms.html">${icon('🔍')} Explore platforms →</a>
+      <div id="resume"></div><h2>${icon('🎯')} Featured Resources</h2>${grid(featured.map(id => byId.get(id)))}</div>`;
   } else if (view === 'categories' && !topic) {
     main.innerHTML = heading(summary, 'Categories', 'Choose a starting point and follow a learning path.') +
       `<div class="wrap">${start}<div class="jumps">${groups.map((g,i) => link('#group'+i,g)).join('')}</div>
@@ -113,7 +122,7 @@
         .map(t => link('platforms.html?subtopic=' + encodeURIComponent(t), t)).join('')}</div>
       ${groups.map((g,i) => `<section id="group${i}"><h2>${esc(g)}</h2><div class="cards">${entries
         .filter(([,c]) => c.group === g).map(([id,c]) => `<a class="entry" href="${c.page}">
-        <h3>${esc(c.name)} →</h3>${progress(id)}<p>${esc(c.project)}</p>
+        <h3>${icon(icons[id] || '📚')}${esc(c.name)} →</h3>${progress(id)}<p>${esc(c.project)}</p>
         <small>${esc(unique(inCategory(id).flatMap(r => r.topics)).join(' · '))}</small></a>`).join('')}</div></section>`).join('')}</div>`;
   } else if (topic && !current) {
     main.innerHTML = '<div class="wrap"><h1>Category unavailable</h1><a href="categories.html">Browse categories</a></div>';

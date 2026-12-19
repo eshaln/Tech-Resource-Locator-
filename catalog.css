@@ -38,6 +38,29 @@ body nav.site {
 }
 .entry { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
 .entry:hover { border-color: #53b77d; }
+.graphic::before { content: attr(data-icon); }
+.entry h3 { display: flex; align-items: center; gap: 12px; }
+.entry .graphic {
+  flex: none; display: grid; place-items: center; width: 46px; height: 46px;
+  font-size: 25px; border-radius: 12px; border: 1px solid #39566a;
+  background: linear-gradient(135deg, #29445d, #153538);
+}
+[data-view="home"] .intro::before {
+  content: ""; display: block; width: 126px; height: 112px;
+  margin: -18px auto 6px; background: url("rocket.svg") center / contain no-repeat;
+}
+@media (min-width: 900px) {
+  [data-view="home"] .intro {
+    display: grid; grid-template-columns: minmax(0, 760px) 22%;
+    justify-content: center; align-content: center; text-align: left;
+    padding-inline: 6%;
+  }
+  [data-view="home"] .intro::before {
+    grid-area: 1 / 2 / 4 / 3; align-self: center;
+    width: 100%; height: auto; aspect-ratio: 27 / 24; margin: 0;
+  }
+  [data-view="home"] .intro :is(h1,p) { margin-inline: 0; }
+}
 a.entry { text-decoration: none; }
 .entry p, .path p, .hint { margin: 0; color: #c1cfe0; }
 .entry small, .wrap small { font-size: 14px; color: #b9cbe1; }
