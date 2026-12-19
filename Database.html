@@ -1,264 +1,31 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Database Resources</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body class="db-body">
-    <nav class="nav-bar">
-        <h1 id="nav-heading">Tech Resources Locator</h1>
-        <div class="nav-menu">
-            <a href="index.html">Home</a>
-            <a href="categories.html">Categories</a>
-            <a href="platforms.html">Platforms</a>
-            <a href="about.html">About</a>
-            <a href="contact.html">Contact</a>
-        </div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Databases | Tech Resources Locator</title>
+    <link rel="stylesheet" href="catalog.css" />
+    <script defer src="resources.js"></script>
+    <script defer src="catalog.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <nav class="site">
+      <a class="brand" href="index.html">Tech Resources Locator</a>
+      <div class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="categories.html">Categories</a>
+        <a href="platforms.html">Platforms</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="submit.html">Submit a resource</a>
+      </div>
     </nav>
-
-    <main>
-        <header class="hero-section">
-            <div class="hero-content">
-                <span id="db-label">DATABASE ENGINEERING</span><br>
-                <h1 id="db-title">Database Resources</h1><br>
-                <p id="db-description">Welcome to our Database Resources section! Here you can find a curated list of the best platforms for learning database management, query optimization, system design, and administration skills.</p>
-            </div>
-        </header>
-
-        <section class="path">
-            <h2 class="section-heading">Database Engineering Learning Path</h2>
-            <p class="section-description">Follow this structured learning path to master database systems from foundational SQL to distributed architectures.</p>
-
-            <div class="path-grid">
-                <article class="path-step">
-                    <span class="step-number">01</span>
-                    <h3 class="step-title">Relational Foundations & SQL</h3>
-                    <p class="step-description">Master relational algebra, normalization, schema design, and standard SQL queries using engines like PostgreSQL or MySQL.</p>
-                </article>
-
-                <article class="path-step">
-                    <span class="step-number">02</span>
-                    <h3 class="step-title">Database Architecture & Indexing</h3>
-                    <p class="step-description">Understand storage engines, B-Trees, LSM-Trees, buffer pools, query execution plans, and transaction locking mechanisms.</p>
-                </article>
-
-                <article class="path-step">
-                    <span class="step-number">03</span>
-                    <h3 class="step-title">NoSQL & Key-Value Stores</h3>
-                    <p class="step-description">Explore non-relational models including document databases (MongoDB), key-value stores (Redis), and graph databases (Neo4j).</p>
-                </article>
-
-                <article class="path-step">
-                    <span class="step-number">04</span>
-                    <h3 class="step-title">Distributed Systems & Replication</h3>
-                    <p class="step-description">Learn about sharding, leader-follower replication, CAP theorem, consensus algorithms (Raft/Paxos), and ACID vs BASE trade-offs.</p>
-                </article>
-
-                <article class="path-step">
-                    <span class="step-number">05</span>
-                    <h3 class="step-title">Optimization, Security & DBA</h3>
-                    <p class="step-description">Perform slow query profiling, index optimization, backup/disaster recovery, access control, and zero-downtime schema migrations.</p>
-                </article>
-            </div>
-        </section>
-
-        <section class="resources">
-            <h2 class="section-heading">Featured Resources</h2>
-            <p class="section-description">Check out these curated resources to enhance your database development and administration skills:</p>
-
-            <div class="resource-grid">
-                <!-- Resource 1 -->
-                <article class="resource-card">
-                    <div class="resource-top">
-                        <span class="resource-type">COURSE</span>
-                        <span class="resource-level">BEGINNER → INTERMEDIATE</span>
-                    </div>
-
-                    <h3>Stanford Online — Databases: Relational Databases & SQL</h3>
-
-                    <p>Stanford's classic online course covering relational database design, relational algebra, SQL query construction, subqueries, constraints, views, and database triggers.</p>
-
-                    <div class="resource-tags">
-                        <span>SQL</span>
-                        <span>Relational Algebra</span>
-                        <span>Database Design</span>
-                    </div>
-
-                    <div class="resource-footer">
-                        <span class="cost">FREE</span>
-                        <a href="https://online.stanford.edu/courses/soe-ydatabases-databases-relational-databases-and-sql" target="_blank" rel="noopener noreferrer" class="resource-button">Visit Resource →</a>
-                    </div>
-                </article>
-
-                <!-- Resource 2 -->
-                <article class="resource-card">
-                    <div class="resource-top">
-                        <span class="resource-type">UNIVERSITY COURSE</span>
-                        <span class="resource-level">INTERMEDIATE → ADVANCED</span>
-                    </div>
-
-                    <h3>CMU 15-445/645 — Intro to Database Systems</h3>
-
-                    <p>Carnegie Mellon's flagship database systems engineering course covering disk storage engines, buffer pool management, index implementations, query execution, and concurrency control.</p>
-
-                    <div class="resource-tags">
-                        <span>C++</span>
-                        <span>Storage Engines</span>
-                        <span>Concurrency Control</span>
-                    </div>
-
-                    <div class="resource-footer">
-                        <span class="cost">FREE</span>
-                        <a href="https://15445.courses.cs.cmu.edu/" target="_blank" rel="noopener noreferrer" class="resource-button">Visit Resource →</a>
-                    </div>
-                </article>
-
-                <!-- Resource 3 -->
-                <article class="resource-card">
-                    <div class="resource-top">
-                        <span class="resource-type">OFFICIAL PATHWAY</span>
-                        <span class="resource-level">ALL LEVELS</span>
-                    </div>
-
-                    <h3>MongoDB University — Developer Learning Path</h3>
-
-                    <p>Comprehensive library of official hands-on courses covering document modeling, aggregation pipelines, indexing strategies, indexing performance, and cluster deployment.</p>
-
-                    <div class="resource-tags">
-                        <span>NoSQL</span>
-                        <span>MongoDB</span>
-                        <span>Data Modeling</span>
-                    </div>
-
-                    <div class="resource-footer">
-                        <span class="cost">FREE</span>
-                        <a href="https://learn.mongodb.com/" target="_blank" rel="noopener noreferrer" class="resource-button">Visit Resource →</a>
-                    </div>
-                </article>
-
-                <!-- Resource 4 -->
-                <article class="resource-card">
-                    <div class="resource-top">
-                        <span class="resource-type">DOCUMENTATION & GUIDES</span>
-                        <span class="resource-level">BEGINNER → INTERMEDIATE</span>
-                    </div>
-
-                    <h3>PostgreSQL Official Documentation & Manuals</h3>
-
-                    <p>The gold-standard reference manual for PostgreSQL, offering deep dives into data types, JSONB, window functions, indexing (B-Tree, GIN, GiST), and transaction isolation levels.</p>
-
-                    <div class="resource-tags">
-                        <span>PostgreSQL</span>
-                        <span>SQL</span>
-                        <span>ACID Transactions</span>
-                    </div>
-
-                    <div class="resource-footer">
-                        <span class="cost">FREE</span>
-                        <a href="https://www.postgresql.org/docs/" target="_blank" rel="noopener noreferrer" class="resource-button">Visit Resource →</a>
-                    </div>
-                </article>
-
-                <!-- Resource 5 -->
-                <article class="resource-card">
-                    <div class="resource-top">
-                        <span class="resource-type">PRACTICE & TUTORIALS</span>
-                        <span class="resource-level">BEGINNER</span>
-                    </div>
-
-                    <h3>freeCodeCamp — Relational Database Certification</h3>
-
-                    <p>Interactive hands-on curriculum teaching SQL, PostgreSQL, Bash scripting, and Git directly inside a Linux terminal container environment.</p>
-
-                    <div class="resource-tags">
-                        <span>PostgreSQL</span>
-                        <span>Bash</span>
-                        <span>SQL</span>
-                    </div>
-
-                    <div class="resource-footer">
-                        <span class="cost">FREE</span>
-                        <a href="https://www.freecodecamp.org/learn/relational-database/" target="_blank" rel="noopener noreferrer" class="resource-button">Visit Resource →</a>
-                    </div>
-                </article>
-
-                <!-- Resource 6 -->
-                <article class="resource-card">
-                    <div class="resource-top">
-                        <span class="resource-type">BOOK & REFERENCE</span>
-                        <span class="resource-level">INTERMEDIATE</span>
-                    </div>
-
-                    <h3>Use The Index, Luke! — Database Performance Guide</h3>
-
-                    <p>An essential resource dedicated to database performance tuning for developers, explaining indexing internals, join algorithms, and slow query diagnostics.</p>
-
-                    <div class="resource-tags">
-                        <span>Indexing</span>
-                        <span>Performance Tuning</span>
-                        <span>Query Optimization</span>
-                    </div>
-
-                    <div class="resource-footer">
-                        <span class="cost">FREE</span>
-                        <a href="https://use-the-index-luke.com/" target="_blank" rel="noopener noreferrer" class="resource-button">Read Guide →</a>
-                    </div>
-                </article>
-            </div>
-        </section>
-
-        <section class="support-section">
-            <h2 class="section-heading">Supporting Database Skills</h2>
-
-            <div class="support-grid">
-                <article class="support-card">
-                    <h3>Data Structures & Algorithms for DBs</h3>
-                    <p>Hash maps, B-Trees, LSM-Trees, write-ahead logging (WAL), and memory allocation strategies.</p>
-                    <a href="https://www.geeksforgeeks.org/dbms/" target="_blank" rel="noopener noreferrer" class="open-section">Explore Resources →</a>
-                </article>
-
-                <article class="support-card">
-                    <h3>Cloud Warehousing & Big Data</h3>
-                    <p>OLAP engines, columnar storage, data lakes, Snowflake, Google BigQuery, and Amazon Redshift.</p>
-                    <a href="https://aws.amazon.com/rds/" target="_blank" rel="noopener noreferrer" class="open-section">Explore Resources →</a>
-                </article>
-
-                <article class="support-card">
-                    <h3>DBOps & Schema Migrations</h3>
-                    <p>Containerization with Docker, schema version control tools (Flyway, Liquibase), and replication setup.</p>
-                    <a href="https://www.docker.com/resources/what-container/" target="_blank" rel="noopener noreferrer" class="open-section">Explore Resources →</a>
-                </article>
-            </div>
-        </section>
-
-        <section class="guide-section">
-            <h2 class="section-heading">How Should You Choose Your Starting Point?</h2>
-
-            <details>
-                <summary>I'm completely new to databases</summary>
-                <p>Start with standard relational databases using <strong>PostgreSQL</strong> or <strong>MySQL</strong>. Focus on mastering basic <code>SELECT</code> queries, <code>JOIN</code> operations, foreign keys, and schema design before diving into advanced database administration or alternative database models.</p>
-            </details>
-
-            <details>
-                <summary>Which database engine should I choose?</summary>
-                <p>
-                    • <strong>PostgreSQL:</strong> The industry standard for open-source relational databases, advanced indexing, and JSON support.<br />
-                    • <strong>MySQL / MariaDB:</strong> Widely adopted, highly accessible, and powering vast web ecosystems (WordPress, LAMP stack).<br />
-                    • <strong>MongoDB / Redis:</strong> Ideal when dealing with flexible document structures or high-speed in-memory key-value caching.
-                </p>
-            </details>
-
-            <details>
-                <summary>How do I practice and build a strong database portfolio?</summary>
-                <p>Design complete schema backends for real-world applications (e.g., e-commerce order tracking or social networks), write migration scripts, run stress tests using tools like <em>pgbench</em>, and publish query execution plan (EXPLAIN ANALYZE) performance comparisons on GitHub.</p>
-            </details>
-        </section>
+    <main id="main" data-view="directory" data-topic="db">
+      <h1>Databases</h1>
+      <p>Loading the directory requires JavaScript and the local catalog.
+        <a href="resources.js">Read the data</a> or <a href="contact.html">contact the team</a>.</p>
     </main>
-
-    <footer class="home-footer">
-        <p>&copy; 2026 Tech Resources Locator. Built for developers, by developers.</p>
-    </footer>
-</body>
+    <footer class="home-footer">&copy; 2026 Tech Resources Locator. Built for developers, by developers.</footer>
+  </body>
 </html>
