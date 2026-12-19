@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Cloud and DevOps | Tech Resources Locator</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body class="platforms-page">
+    <!-- =========================================================
+         NAVIGATION
+    ========================================================== -->
+
+    <nav class="nav-bar">
+      <div id="nav-heading">Tech Resources Locator</div>
+
+      <div class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="categories.html">Categories</a>
+        <a href="platforms.html">Platforms</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+
+    <!-- =========================================================
+         HERO
+    ========================================================== -->
+
+    <header class="platform-directory-hero">
+      <div class="platform-directory-hero-content">
+        <h1>Cloud and DevOps</h1>
+        <p>Package applications, orchestrate containers and automate cloud infrastructure.</p>
+      </div>
+    </header>
+
+    <main class="platform-directory-main">
+      <section class="platform-category">
+        <div class="platform-category-heading">
+          <div>
+            <h2>Learning resources</h2>
+            <p>Start with the first resource and work through the examples.</p>
+          </div>
+        </div>
+        <div class="platform-directory-grid">
+          <article class="directory-card">
+            <div class="directory-card-top">
+              <span class="directory-type">TUTORIAL</span>
+              <span class="directory-level">BEGINNER</span>
+            </div>
+            <h3>Docker Get Started</h3>
+            <p>Build an image, run a container and publish a port to view your app locally.</p>
+            <div class="directory-tags"><span>Docker</span><span>Containers</span></div>
+            <a href="https://docs.docker.com/get-started/" target="_blank" rel="noopener noreferrer"
+               class="directory-button" aria-label="Open Docker Get Started">Visit Platform &rarr;</a>
+          </article>
+          <article class="directory-card">
+            <div class="directory-card-top">
+              <span class="directory-type">TUTORIAL</span>
+              <span class="directory-level">INTERMEDIATE</span>
+            </div>
+            <h3>Kubernetes Basics</h3>
+            <p>Deploy a service, scale its replicas and roll out an update to a cluster.</p>
+            <div class="directory-tags"><span>Kubernetes</span><span>Deployment</span></div>
+            <a href="https://kubernetes.io/docs/tutorials/kubernetes-basics/" target="_blank" rel="noopener noreferrer"
+               class="directory-button" aria-label="Open Kubernetes Basics">Visit Platform &rarr;</a>
+          </article>
+          <article class="directory-card">
+            <div class="directory-card-top">
+              <span class="directory-type">TUTORIAL</span>
+              <span class="directory-level">INTERMEDIATE</span>
+            </div>
+            <h3>Terraform Tutorials</h3>
+            <p>Start with the Docker tutorial to practice planning, applying and removing infrastructure locally.</p>
+            <div class="directory-tags"><span>Infrastructure as code</span><span>Cloud</span></div>
+            <a href="https://developer.hashicorp.com/terraform/tutorials" target="_blank" rel="noopener noreferrer"
+               class="directory-button" aria-label="Open Terraform Tutorials">Visit Platform &rarr;</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="platform-discovery">
+        <span class="platform-hero-label">PRACTICE PROJECT</span>
+        <h2>Deploy a local web service</h2>
+        <p>Containerize a small site and deploy two replicas to a local Kubernetes cluster. Delete one pod and observe how the deployment restores it.</p>
+        <a href="categories.html" class="platform-discovery-button">Explore Categories &rarr;</a>
+      </section>
+    </main>
+
+    <footer class="home-footer">
+      <p>
+        &copy; 2026 Tech Resources Locator. Built for developers, by developers.
+      </p>
+    </footer>
+  </body>
+</html>
