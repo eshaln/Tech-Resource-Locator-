@@ -41,6 +41,12 @@ The directory also includes dedicated pages for:
 - `Game.html` – Game Development
 - `Software.html` – Software Development
 - `Web.html` – Web Development
+- `SystemDesign.html` - System Design
+- `Blockchain.html` - Blockchain
+- `Fintech.html` - Fintech
+- `CloudDevOps.html` - Cloud and DevOps
+- `DataEngineering.html` - Data Engineering
+- `Mobile.html` - Mobile Development
 
 ## Technologies Used
 
