@@ -3,157 +3,29 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Tech Resources Locator</title>
-    <link rel="stylesheet" href="index_style.css" />
+    <title>Home | Tech Resources Locator</title>
+    <link rel="stylesheet" href="catalog.css" />
+    <script defer src="resources.js"></script>
+    <script defer src="catalog.js"></script>
   </head>
   <body>
-    <nav>
-      <h1 id="nav-heading">Tech Resources Locator</h1>
-
+    <a class="skip" href="#main">Skip to content</a>
+    <nav class="site">
+      <a class="brand" href="index.html">Tech Resources Locator</a>
       <div class="nav-menu">
-        <a href="index.html">Home</a>
+        <a href="index.html" aria-current="page">Home</a>
         <a href="categories.html">Categories</a>
         <a href="platforms.html">Platforms</a>
         <a href="about.html">About</a>
         <a href="contact.html">Contact</a>
+        <a href="submit.html">Submit a resource</a>
       </div>
     </nav>
-
-    <header class="home-hero">
-      <h1>Welcome to Tech Resources Locator</h1>
-      <p>Your ultimate directory for AI, Web Dev, Cyber Security, and more.</p>
-      <a href="platforms.html" class="cta-button">Explore Platforms</a>
-    </header>
-
-    <div id="main-display">
-      <section class="features-section">
-        <h2 class="section-title">Why Use Tech Resources Locator?</h2>
-
-        <div class="features-grid">
-          <div class="feature-card">
-            <div class="feature-icon">🎯</div>
-            <h3>Curated Content</h3>
-            <p>
-              We handpick the most relevant and high-quality resources so you
-              don't have to waste time searching.
-            </p>
-          </div>
-
-          <div class="feature-card">
-            <div class="feature-icon">🚀</div>
-            <h3>Boost Your Skills</h3>
-            <p>
-              From beginner tutorials to advanced documentation, find exactly
-              what you need to level up.
-            </p>
-          </div>
-
-          <div class="feature-card">
-            <div class="feature-icon">🔍</div>
-            <h3>Easy Navigation</h3>
-            <p>
-              Our organized categories make it simple to find tools for AI, Web
-              Dev, Cyber Security, and more.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <!-- Trending Resources Section -->
-      <section class="trending-section">
-        <h2 class="section-title">Trending This Week</h2>
-        <div class="trending-list">
-          <div class="trending-item">
-            <div class="item-info">
-              <h4>Advanced Java & Spring Boot Architecture</h4>
-              <p>Software Engineering & Systems Thinking</p>
-            </div>
-            <a href="https://spring.academy/" target="_blank" class="item-link"
-              >View Resource →</a
-            >
-          </div>
-
-          <div class="trending-item">
-            <div class="item-info">
-              <h4>Python Automation & Logic Building</h4>
-              <p>Software Engineering</p>
-            </div>
-            <a
-              href="https://www.freecodecamp.org/learn/python-v9/"
-              target="_blank"
-              class="item-link"
-              >View Resource →</a
-            >
-          </div>
-
-          <div class="trending-item">
-            <div class="item-info">
-              <h4>Figma UI Design Systems</h4>
-              <p>Web Development & Design</p>
-            </div>
-            <a href="https://help.figma.com/" target="_blank" class="item-link"
-              >View Resource →</a
-            >
-          </div>
-
-          <div class="trending-item">
-            <div class="item-info">
-              <h4>Cybersecurity & Network Defense Foundations</h4>
-              <p>Cyber Security</p>
-            </div>
-            <a
-              href="https://www.netacad.com/courses/cybersecurity"
-              target="_blank"
-              class="item-link"
-              >View Resource →</a
-            >
-          </div>
-
-          <div class="trending-item">
-            <div class="item-info">
-              <h4>Machine Learning Models & Data Serialization</h4>
-              <p>AI and ML</p>
-            </div>
-            <a
-              href="https://www.kaggle.com/learn"
-              target="_blank"
-              class="item-link"
-              >View Resource →</a
-            >
-          </div>
-        </div>
-      </section>
-
-      <!-- Bottom CTA Section -->
-      <section class="bottom-cta">
-        <h2>Ready to start building?</h2>
-        <p>
-          Join developers worldwide who are mastering software architecture from
-          the ground up.
-        </p>
-        <a href="categories.html" class="cta-button">Browse All Categories</a>
-      </section>
-
-      <!-- Submit a Resource CTA Banner -->
-      <section class="submit-cta-banner">
-        <div class="cta-content">
-          <h2>Help the Community Grow 🌱</h2>
-          <p>
-            Know an amazing tool, tutorial, or documentation? Suggest a link and
-            help developers worldwide master their craft.
-          </p>
-        </div>
-        <div class="cta-action">
-          <!-- Links to a new page where you can later add a form -->
-          <a href="contact.html" class="btn-submit-solid">Submit a Resource</a>
-        </div>
-      </section>
-      <footer class="home-footer">
-        <p>
-          &copy; 2026 Tech Resources Locator. Built for developers, by
-          developers.
-        </p>
-      </footer>
-    </div>
+    <main id="main" data-view="home">
+      <h1>Home</h1>
+      <p>Loading the directory requires JavaScript and the local catalog.
+        <a href="resources.js">Read the data</a> or <a href="contact.html">contact the team</a>.</p>
+    </main>
+    <footer class="home-footer">&copy; 2026 Tech Resources Locator. Built for developers, by developers.</footer>
   </body>
 </html>
