@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Suggest a resource | Tech Resources Locator</title>
+    <link rel="stylesheet" href="catalog.css" />
+    <script defer src="resources.js"></script>
+    <script defer src="catalog.js"></script><script defer src="contact.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <nav class="site">
+      <a class="brand" href="index.html">Tech Resources Locator</a>
+      <div class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="categories.html">Categories</a>
+        <a href="platforms.html">Platforms</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="submit.html" aria-current="page">Submit a resource</a>
+      </div>
+    </nav>
+    <main id="main" data-view="submit">
+      <header class="intro">
+        <h1>Suggest a resource</h1>
+        <p>Send a learning link to the team for review. Suggestions are not published automatically.</p>
+      </header>
+      <form class="wrap suggest" action="https://formspree.io/f/moeaovnp" method="post" id="contact-form">
+        <input type="hidden" name="subject" value="Resource suggestion" />
+        <label>Resource title<input name="title" maxlength="120" required pattern=".*\S.*" /></label>
+        <label>Resource URL<input type="url" name="url" placeholder="https://example.org/course" pattern="https?://.+" required /></label>
+        <label>Category<select name="category" required><option value="">Choose a category</option></select></label>
+        <label>Resource type<input name="type" placeholder="Course, book, tool" required maxlength="80" pattern=".*\S.*" /></label>
+        <label>Access<select name="price" required>
+          <option value="">Choose access</option><option>Completely Free</option><option>Free Tier</option>
+          <option>Free to Learn</option><option>Student Benefit</option><option>Paid</option><option>Unverified</option>
+        </select></label>
+        <label>Why is it useful? Include limits or license information if known.
+          <textarea name="message" rows="5" maxlength="1500" required></textarea>
+        </label>
+        <label>Your email (optional)<input type="email" name="email" autocomplete="email" /></label>
+        <p>Formspree delivers this form to the site team. Please leave out sensitive information.</p>
+        <button type="submit">Send suggestion</button>
+        <p id="form-message" role="status"></p>
+      </form>
+    </main>
+    <footer class="home-footer">&copy; 2026 Tech Resources Locator. Built for developers, by developers.</footer>
+  </body>
+</html>
