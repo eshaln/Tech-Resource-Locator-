@@ -3,151 +3,29 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Categories</title>
-    <link rel="stylesheet" href="style.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap"
-      rel="stylesheet"
-    />
+    <title>Categories | Tech Resources Locator</title>
+    <link rel="stylesheet" href="catalog.css" />
+    <script defer src="resources.js"></script>
+    <script defer src="catalog.js"></script>
   </head>
-  <body class="platforms-body">
-    <nav class="nav-bar">
-      <h1 id="nav-heading">Tech Resources Locator</h1>
-
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <nav class="site">
+      <a class="brand" href="index.html">Tech Resources Locator</a>
       <div class="nav-menu">
         <a href="index.html">Home</a>
-        <a href="categories.html">Categories</a>
+        <a href="categories.html" aria-current="page">Categories</a>
         <a href="platforms.html">Platforms</a>
         <a href="about.html">About</a>
         <a href="contact.html">Contact</a>
+        <a href="submit.html">Submit a resource</a>
       </div>
     </nav>
-
-    <header class="platforms-header">
-      <div class="platforms-header-content">
-        <h1 id="platforms-title">Categories</h1>
-        <p id="platforms-description">
-          Welcome to our Categories section! Here you can find a curated list of
-          the best categories for learning and developing your tech skills.
-        </p>
-      </div>
-    </header>
-
-    <main class="platforms-main">
-      <section class="platforms-grid">
-        <a class="platform-card" href="AI.html">
-          <div class="platform-icon">🤖</div>
-          <h2 class="platform-title">AI and ML</h2>
-          <p class="platform-description">
-            Explore the best platforms for learning and developing your AI
-            skills.
-          </p>
-          <span class="open-section">Open section →</span>
-        </a>
-
-        <a class="platform-card" href="Cyber.html">
-          <div class="platform-icon">🛡️</div>
-          <h2 class="platform-title">Cyber Security</h2>
-          <p class="platform-description">
-            Explore the best platforms for learning and developing your cyber
-            security skills.
-          </p>
-          <span class="open-section">Open section →</span>
-        </a>
-
-        <a class="platform-card" href="Database.html">
-          <div class="platform-icon">🗄️</div>
-          <h2 class="platform-title">Databases</h2>
-          <p class="platform-description">
-            Explore the best platforms for learning and developing your database
-            skills.
-          </p>
-          <span class="open-section">Open section →</span>
-        </a>
-
-        <a class="platform-card" href="Web.html">
-          <div class="platform-icon">🌐</div>
-          <h2 class="platform-title">Web Development</h2>
-          <p class="platform-description">
-            Explore the best platforms for learning and developing your web
-            development skills.
-          </p>
-          <span class="open-section">Open section →</span>
-        </a>
-
-        <a class="platform-card" href="Game.html">
-          <div class="platform-icon">🎮</div>
-          <h2 class="platform-title">Game Development</h2>
-          <p class="platform-description">
-            Explore the best platforms for learning and developing your game
-            development skills.
-          </p>
-          <span class="open-section">Open section →</span>
-        </a>
-
-        <a class="platform-card" href="Software.html">
-          <div class="platform-icon">💻</div>
-          <h2 class="platform-title">Software Engineering</h2>
-          <p class="platform-description">
-            Explore the best platforms for learning and developing your software
-            engineering skills.
-          </p>
-          <span class="open-section">Open section →</span>
-        </a>
-
-        <a class="platform-card" href="SystemDesign.html">
-          <div class="platform-icon" aria-hidden="true">&#x1F3D7;</div>
-          <h2 class="platform-title">System Design</h2>
-          <p class="platform-description">Plan scalable services and explore caching, queues and reliability.</p>
-          <span class="open-section">Open section &rarr;</span>
-        </a>
-
-        <a class="platform-card" href="Blockchain.html">
-          <div class="platform-icon" aria-hidden="true">&#x26D3;</div>
-          <h2 class="platform-title">Blockchain</h2>
-          <p class="platform-description">Explore Ethereum transactions, smart contracts and local testing.</p>
-          <span class="open-section">Open section &rarr;</span>
-        </a>
-
-        <a class="platform-card" href="Fintech.html">
-          <div class="platform-icon" aria-hidden="true">&#x1F4B3;</div>
-          <h2 class="platform-title">Fintech</h2>
-          <p class="platform-description">Build payment flows and explore banking APIs with sandbox data.</p>
-          <span class="open-section">Open section &rarr;</span>
-        </a>
-
-        <a class="platform-card" href="CloudDevOps.html">
-          <div class="platform-icon" aria-hidden="true">&#x2601;</div>
-          <h2 class="platform-title">Cloud and DevOps</h2>
-          <p class="platform-description">Package applications, orchestrate containers and automate cloud infrastructure.</p>
-          <span class="open-section">Open section &rarr;</span>
-        </a>
-
-        <a class="platform-card" href="DataEngineering.html">
-          <div class="platform-icon" aria-hidden="true">&#x1F4CA;</div>
-          <h2 class="platform-title">Data Engineering</h2>
-          <p class="platform-description">Turn raw files into tested datasets and schedule repeatable pipelines.</p>
-          <span class="open-section">Open section &rarr;</span>
-        </a>
-
-        <a class="platform-card" href="Mobile.html">
-          <div class="platform-icon" aria-hidden="true">&#x1F4F1;</div>
-          <h2 class="platform-title">Mobile Development</h2>
-          <p class="platform-description">Build native and cross-platform apps with Kotlin, Swift or Dart.</p>
-          <span class="open-section">Open section &rarr;</span>
-        </a>
-      </section>
-      
+    <main id="main" data-view="categories">
+      <h1>Categories</h1>
+      <p>Loading the directory requires JavaScript and the local catalog.
+        <a href="resources.js">Read the data</a> or <a href="contact.html">contact the team</a>.</p>
     </main>
-    <footer class="home-footer">
-        <p>
-          &copy; 2026 Tech Resources Locator. Built for developers, by
-          developers.
-        </p>
-      </footer>
+    <footer class="home-footer">&copy; 2026 Tech Resources Locator. Built for developers, by developers.</footer>
   </body>
 </html>
