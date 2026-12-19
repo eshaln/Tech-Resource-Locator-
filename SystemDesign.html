@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>System Design | Tech Resources Locator</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body class="platforms-page">
+    <!-- =========================================================
+         NAVIGATION
+    ========================================================== -->
+
+    <nav class="nav-bar">
+      <div id="nav-heading">Tech Resources Locator</div>
+
+      <div class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="categories.html">Categories</a>
+        <a href="platforms.html">Platforms</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+
+    <!-- =========================================================
+         HERO
+    ========================================================== -->
+
+    <header class="platform-directory-hero">
+      <div class="platform-directory-hero-content">
+        <h1>System Design</h1>
+        <p>Plan scalable services and explore caching, queues and reliability.</p>
+      </div>
+    </header>
+
+    <main class="platform-directory-main">
+      <section class="platform-category">
+        <div class="platform-category-heading">
+          <div>
+            <h2>Learning resources</h2>
+            <p>Start with the first resource and work through the examples.</p>
+          </div>
+        </div>
+        <div class="platform-directory-grid">
+          <article class="directory-card">
+            <div class="directory-card-top">
+              <span class="directory-type">GUIDE</span>
+              <span class="directory-level">BEGINNER</span>
+            </div>
+            <h3>System Design Primer</h3>
+            <p>Trace a request through a load balancer, cache and database. Compare designs for read-heavy services.</p>
+            <div class="directory-tags"><span>Scalability</span><span>Architecture</span></div>
+            <a href="https://github.com/donnemartin/system-design-primer" target="_blank" rel="noopener noreferrer"
+               class="directory-button" aria-label="Open System Design Primer">Visit Platform &rarr;</a>
+          </article>
+          <article class="directory-card">
+            <div class="directory-card-top">
+              <span class="directory-type">CATALOG</span>
+              <span class="directory-level">INTERMEDIATE</span>
+            </div>
+            <h3>Azure Architecture Patterns</h3>
+            <p>Compare cache-aside and queue-based load leveling. Identify the bottleneck each pattern addresses.</p>
+            <div class="directory-tags"><span>Queues</span><span>Distributed systems</span></div>
+            <a href="https://learn.microsoft.com/en-us/azure/architecture/patterns/" target="_blank" rel="noopener noreferrer"
+               class="directory-button" aria-label="Open Azure Architecture Patterns">Visit Platform &rarr;</a>
+          </article>
+          <article class="directory-card">
+            <div class="directory-card-top">
+              <span class="directory-type">BOOK</span>
+              <span class="directory-level">ADVANCED</span>
+            </div>
+            <h3>Google Site Reliability Engineering</h3>
+            <p>Study service level objectives and use latency and error rates to define a reliability target.</p>
+            <div class="directory-tags"><span>SRE</span><span>Monitoring</span></div>
+            <a href="https://sre.google/sre-book/table-of-contents/" target="_blank" rel="noopener noreferrer"
+               class="directory-button" aria-label="Open Google Site Reliability Engineering">Visit Platform &rarr;</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="platform-discovery">
+        <span class="platform-hero-label">PRACTICE PROJECT</span>
+        <h2>Design a URL shortener</h2>
+        <p>Sketch the read and write paths. Estimate requests per second for one million daily redirects, then plan for a tenfold traffic spike. Explain how you would handle a failed cache.</p>
+        <a href="categories.html" class="platform-discovery-button">Explore Categories &rarr;</a>
+      </section>
+    </main>
+
+    <footer class="home-footer">
+      <p>
+        &copy; 2026 Tech Resources Locator. Built for developers, by developers.
+      </p>
+    </footer>
+  </body>
+</html>
