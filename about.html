@@ -11,19 +11,22 @@
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     />
    
+    <link rel="stylesheet" href="catalog.css" />
   </head>
   <body>
-    <nav>
-      <h1 id="nav-heading">Tech Resources Locator</h1>
-
+    <a class="skip" href="#main">Skip to content</a>
+    <nav class="site">
+      <a class="brand" href="index.html">Tech Resources Locator</a>
       <div class="nav-menu">
         <a href="index.html">Home</a>
         <a href="categories.html">Categories</a>
         <a href="platforms.html">Platforms</a>
-        <a href="about.html">About</a>
+        <a href="about.html" aria-current="page">About</a>
         <a href="contact.html">Contact</a>
+        <a href="submit.html">Submit a resource</a>
       </div>
     </nav>
+    <main id="main">
     <div class="about-hero">
       <div class="about-hero-content">
         <h1>About Us</h1>
@@ -128,7 +131,8 @@
         </div>
       </div>
     </div>
-     <footer>
+     </main>
+    <footer>
     <p>
           &copy; 2026 Tech Resources Locator. Built for developers, by
           developers.
