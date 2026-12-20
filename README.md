@@ -1,6 +1,6 @@
 # Tech Resources Locator
 
-Search [296 resources](platforms.html) across [33 categories](categories.html). Find tools, documentation, courses, practice sites, datasets and student offers.
+Search [297 resources](platforms.html) across [33 categories](categories.html). Find tools, documentation, courses, practice sites, datasets and student offers.
 
 ## Finding resources
 
