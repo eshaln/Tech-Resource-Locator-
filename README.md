@@ -1,21 +1,14 @@
 # Tech Resources Locator
 
-## About the Project
+Search [296 resources](platforms.html) across [33 categories](categories.html). Find tools, documentation, courses, practice sites, datasets and student offers.
 
-**Tech Resources Locator** is a static directory for finding resources, following a learning path and choosing a practice project. New to programming? Start with [Computer Science](categories.html?topic=cs).
+## Finding resources
 
-The idea behind this project was simple: while learning HTML and CSS, we wanted to build something practical rather than just create another collection of practice pages.
-
-The website provides a directory of resources across different technology fields, making it easier for students, beginners, and tech enthusiasts to discover useful platforms, tools, and learning materials.
-
-The project began as an HTML and CSS exercise. JavaScript now renders the catalog and tracks learning locally.
-
-## Features
-
-- Browse eight subject groups, four focused subtopics and a project for each category.
-- Combine keyword, skill, pricing, format, certificate, language and practice filters on Platforms.
-- Save a checklist, mark resources and projects complete, and resume unfinished saved or recently viewed material.
-- Read access and reuse notes in each card. Estimated study bands are editorial guidance. Unknown terms need confirmation with the provider.
+- Search from the homepage or browse featured resources and category shortcuts.
+- Combine search terms with category, difficulty, price, format, language and certificate filters. Select **Project-based** under **More filters** for hands-on material.
+- Open **Requirements and terms** to compare licensing, eligibility, prerequisites and certificate costs. **Visit Resource** opens the provider in a new tab.
+- Share a search with a URL such as `platforms.html?query=python`. The directory stores no visit history.
+- Use [Submit a resource](submit.html) to suggest an addition.
 
 ## Website Structure
 
@@ -53,7 +46,7 @@ New categories use `categories.html?topic=<id>`. The original URLs remain availa
 | ---------- | --------------------------------------- |
 | HTML5      | Website structure and content           |
 | CSS3       | Styling, layouts, and responsive design |
-| JavaScript | Catalog, filters, progress and forms    |
+| JavaScript | Search, filters, cards and forms    |
 
 The project was built using plain HTML, CSS, and JavaScript without relying on frontend frameworks or libraries.
 
@@ -97,11 +90,11 @@ You can explore the project on your local machine:
 
 3. Open `index.html` in your browser.
 
-No build step is required. Enable JavaScript. For shared progress across pages, run `python -m http.server 8000 --bind 127.0.0.1` in the repository and open [the local site](http://127.0.0.1:8000/). Browsers can isolate storage for individual files opened directly. Saved IDs, completed items, projects and up to 30 recent resources stay in local storage under `trl.learning.v1`. Clearing site data removes them.
+No build step is required. Enable JavaScript to render the catalog.
 
 ## Maintaining the catalog
 
-Edit the JSON object assigned to `window.catalog` in `resources.js`. This script works from disk without a JSON fetch. Keep IDs stable. Add categories to the same entry for cross-listing and create separate entries for distinct courses. Each category needs a group, name, project, route and ordered resource IDs. Named roadmap stages each use two IDs. The homepage reads the featured IDs from this same object.
+Edit the JSON object assigned to `window.catalog` in `resources.js`. This script works from disk without a JSON fetch. Keep IDs stable. Add categories to the same entry for cross-listing and create separate entries for distinct courses. Each category needs a group, name, description and page URL. Keep existing URLs stable. The homepage reads featured IDs from the same object.
 
 Check provider terms before updating prices. Free access covers the linked material. Licensed software, asset redistribution, certificates, hosted services and student eligibility are separate considerations. Check the source for current quotas and application windows. Cards with unresolved links carry a warning.
 
@@ -109,7 +102,7 @@ Both forms use the existing Formspree endpoint through `contact.js`. Submissions
 
 ## Local checks
 
-Install Python 3.10+ and run `python -m pip install websocket-client`, then `python test_site.py`. Windows Edge is the default. Set `BROWSER_BIN` to a Chromium executable on other systems. The test uses a temporary browser profile, blocks external HTTPS page requests and mocks form delivery. It checks IDs, tags, paths, counts, internal links, both viewport sizes, keyboard behavior, filters, persistence, form validation and fallback states.
+Install Python 3.10+ and run `python -m pip install websocket-client`, then `python test_site.py`. Windows Edge is the default. Set `BROWSER_BIN` to a Chromium executable on other systems. The test uses a temporary browser profile, blocks external HTTPS page requests and mocks form delivery. It checks IDs, tags, category routes, counts, internal links, both viewport sizes, keyboard behavior, homepage search, combined filters, card details, form validation and fallback states.
 
 ## Migration notes
 
