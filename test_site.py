@@ -41,8 +41,9 @@ def validate():
         assert {"license", "price", "eligibility", "certificateCost"} <= r.keys()
     for key, c in cats.items():
         members = {r["id"] for r in items if key in r["categories"]}
-        assert c["steps"] and set(c["steps"]) <= members and c["project"], key
-        assert "stages" not in c or len(c["steps"]) == 2 * len(c["stages"])
+        assert members and c["description"] and c["page"], key
+        assert not {"steps", "stages", "project"}.intersection(c)
+    assert (len(items), len(cats)) == (296, 33)
     paths = subprocess.check_output(["git", "ls-files", "--cached", "--others",
                                      "--exclude-standard"], text=True).splitlines()
     for f in paths:
@@ -97,9 +98,6 @@ def run(ws, root, data):
     call("Network.setBlockedURLs", urls=["https://*", "http://formspree.io/*"])
     call("Page.addScriptToEvaluateOnNewDocument", source="""
       window.fetch = async () => {window.mockCalls = (window.mockCalls || 0) + 1; return {ok:true}};
-      document.addEventListener('click', e => {
-        if(e.target.closest('[data-visit]')) e.preventDefault();
-      }, true);
       window.q = selector => document.querySelector(selector);
       window.count = () => document.querySelectorAll('#results article').length;
     """)
@@ -117,8 +115,12 @@ def run(ws, root, data):
             assert js("!!q('nav.site') && !!q('main')"), path
             if topic:
                 expected = sum(topic in r["categories"] for r in data["resources"])
-                assert js("count()") == expected and js("!!q('.path')"), path
+                assert js("count()") == expected and js("!!q('h1 .graphic')"), path
+                assert cats[topic]["description"] == js("q('h1 + p').textContent")
+                assert js("document.querySelectorAll('article .visit').length") == expected
+                assert not js("q('progress, article button, [name=list]') !== null")
             if path == "categories.html":
+                assert set(js("Array.from(document.querySelectorAll('a.entry'), a=>a.getAttribute('href'))")) == {c["page"] for c in cats.values()}
                 assert js("document.querySelectorAll('.entry').length") == len(cats)
             if path == "index.html":
                 assert js("document.querySelectorAll('article').length") == len(data["featured"])
@@ -130,7 +132,7 @@ def run(ws, root, data):
     key("Enter")
     assert js("location.hash") == "#main"
     key("Tab")
-    assert js("document.activeElement.href.includes('topic=cs')")
+    assert js("document.activeElement.name === 'query'")
     js("q('#filters summary').focus()")
     assert js("document.activeElement.tagName") == "SUMMARY"
     key("Enter")
@@ -163,25 +165,35 @@ def run(ws, root, data):
     assert js("count()") == sum("Competitive Programming" in r["topics"] for r in data["resources"])
     js("q('#filters').reset()")
     assert js("count()") == len(data["resources"])
-    js("localStorage.setItem('trl.learning.v1','invalid')")
     go("index.html")
-    assert js("!!q('#memory')")
-    js("localStorage.clear()")
-    go("Web.html")
-    js("""q('.entry [data-action=saved]').click();q('.entry [data-visit]').click();
-       q('.path [data-action=done]').click();q('[data-action=projects]').click()""")
-    go("index.html")
-    assert js("!!q('#resume article')")
-    go("Web.html")
-    call("Page.reload")
-    time.sleep(.4)
-    assert js("q('progress').value") == 1
-    assert js("q('[data-action=projects]').getAttribute('aria-pressed')") == "true"
-    for mode in ["saved","recent","resume","done"]:
-        go("platforms.html?list=" + mode)
-        assert js("count()") == 1, mode
+    assert "296 resources" in js("q('.eyebrow').textContent")
+    assert js("q('.shortcuts a') !== null && q('.universal a').getAttribute('href') === 'categories.html'")
+    js("q('.universal input').value='Harvard CS50P';q('.universal button').click()")
+    for _ in range(100):
+        if js("location.pathname.endsWith('/platforms.html') && !!q('#results')"):
+            break
+        time.sleep(.04)
+    assert js("count()") == 1 and js("q('article h3').textContent") == "Harvard CS50P"
+    assert js("q('article .badges').innerText.includes('Video')")
+    js("q('article summary').click()")
+    assert "Certificate cost" in js("q('article details').innerText")
+    assert js("localStorage.length") == 0
     go("categories.html?topic=unknown")
     assert js("q('h1').textContent") == "Category unavailable"
+    partial = call("Page.addScriptToEvaluateOnNewDocument", source="""
+      Object.defineProperty(window, 'catalog', {
+        set(data) {
+          const item = data.resources[0];
+          for (const field of ['topics','languages','format','instruction','price','level'])
+            delete item[field];
+          Object.defineProperty(window, 'catalog', {value:data});
+        }, configurable:true
+      });
+    """)
+    go("platforms.html")
+    assert js("count()") == len(data["resources"])
+    assert js("q('article .badges').innerText.includes('Unverified')")
+    call("Page.removeScriptToEvaluateOnNewDocument", identifier=partial["identifier"])
     call("Network.setBlockedURLs", urls=["https://*", "*resources.js"])
     call("Network.setCacheDisabled", cacheDisabled=True)
     go("index.html")
@@ -205,7 +217,7 @@ def run(ws, root, data):
         assert js("window.mockCalls") == 1
         assert "success" in js("q('#form-message').textContent")
     assert not errors, errors[:1]
-    print("Keyboard, filters, reset, saved state, progress, fallback and simulated forms passed")
+    print("Keyboard, filters, reset, homepage search, cards, fallback and simulated forms passed")
 
 
 if __name__ == "__main__":
