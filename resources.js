@@ -1,420 +1,203 @@
-// Static catalog. Keep IDs stable for saved progress and category paths.
+// Static directory. Keep resource IDs and category URLs stable.
 window.catalog = {
   "categories": {
     "cs": {
       "group": "CS Fundamentals",
       "name": "Computer Science",
-      "project": "Build a logic gate truth table and explain how a CPU uses it.",
       "page": "categories.html?topic=cs",
-      "steps": [
-        "harvard-cs50x",
-        "mit-missing-semester",
-        "operating-systems-three-easy-pieces",
-        "nand2tetris"
-      ]
+      "description": "University courses and textbooks on programming, operating systems and computer architecture."
     },
     "languages": {
       "group": "CS Fundamentals",
       "name": "Programming Languages",
-      "project": "Build the same expense tracker in two languages and compare how they handle invalid input.",
       "page": "categories.html?topic=languages",
-      "steps": [
-        "harvard-cs50p",
-        "kaggle-python",
-        "automate-the-boring-stuff-with-python"
-      ]
+      "description": "Language manuals, interactive exercises and courses for Python, Java, C++ and more."
     },
     "dsa": {
       "group": "CS Fundamentals",
       "name": "Data Structures & Algorithms",
-      "project": "Build a sorting visualizer that counts swaps and comparisons.",
       "page": "categories.html?topic=dsa",
-      "steps": [
-        "visualgo",
-        "algorithm-visualizer",
-        "cses-problem-set",
-        "usaco-guide",
-        "neetcode",
-        "leetcode"
-      ]
+      "description": "Algorithm visualizations, interview questions and competitive programming problems."
     },
     "math": {
       "group": "CS Fundamentals",
       "name": "Mathematics for CS",
-      "project": "Plot a vector before and after a matrix transformation.",
       "page": "categories.html?topic=math",
-      "steps": [
-        "khan-academy-math",
-        "3blue1brown",
-        "mit-mathematics-for-cs"
-      ]
+      "description": "Linear algebra lessons, statistics texts and mathematical coding puzzles."
     },
     "linux": {
       "group": "CS Fundamentals",
       "name": "Linux & Operating Systems",
-      "project": "Write a shell script that summarizes log files and test it on empty input.",
       "page": "categories.html?topic=linux",
-      "steps": [
-        "linux-journey",
-        "the-linux-command-line",
-        "mit-missing-semester",
-        "operating-systems-three-easy-pieces"
-      ]
+      "description": "Shell tutorials, Linux labs and references for managing files and permissions."
     },
     "network": {
       "group": "CS Fundamentals",
       "name": "Computer Networking",
-      "project": "Diagram a browser request from DNS lookup to HTTP response.",
       "page": "categories.html?topic=network",
-      "steps": [
-        "cloudflare-learning-center",
-        "cisco-networking-academy",
-        "computer-networking"
-      ]
+      "description": "Networking courses, packet analysis tools and guides to internet protocols."
     },
     "web": {
       "group": "Development",
       "name": "Web Development",
-      "project": "Publish a responsive portfolio that fetches and filters sample API data.",
       "page": "Web.html",
-      "steps": [
-        "mdn-html",
-        "web-dev",
-        "flexbox-froggy",
-        "mdn-css-layout",
-        "javascript-info",
-        "eloquent-javascript",
-        "pro-git",
-        "learn-git-branching",
-        "react-learn",
-        "next-js-learn",
-        "node-js-learn",
-        "fastapi",
-        "sqlbolt",
-        "jsonplaceholder",
-        "github-pages",
-        "github-actions-quickstart",
-        "frontend-mentor",
-        "devchallenges"
-      ],
-      "stages": [
-        "HTML fundamentals",
-        "CSS and responsive design",
-        "JavaScript",
-        "Git and GitHub",
-        "React and frameworks",
-        "Backend development",
-        "Databases and APIs",
-        "Deployment",
-        "Portfolio project"
-      ]
+      "description": "Browser documentation, accessibility guides and full-stack development courses."
     },
     "mobile": {
       "group": "Development",
       "name": "Mobile Development",
-      "project": "Build a reading list with two screens and verify saved items survive a restart.",
       "page": "Mobile.html",
-      "steps": [
-        "dart-language-tour",
-        "flutter-get-started",
-        "flutter-codelabs",
-        "expo-tutorial"
-      ]
+      "description": "Android, SwiftUI and Flutter tutorials for building mobile apps."
     },
     "backend": {
       "group": "Development",
       "name": "APIs & Backend Development",
-      "project": "Create a notes API with validation and tests for missing records.",
       "page": "categories.html?topic=backend",
-      "steps": [
-        "rest-api-tutorial",
-        "jsonplaceholder",
-        "fastapi",
-        "postman-learning-center"
-      ]
+      "description": "Server frameworks, API design guides and tools for testing requests."
     },
     "game": {
       "group": "Development",
       "name": "Game Development",
-      "project": "Make a small platformer with collision detection and a restart button.",
       "page": "Game.html",
-      "steps": [
-        "godot-engine-documentation",
-        "gdquest",
-        "kenney",
-        "game-programming-patterns"
-      ]
+      "description": "Game engine documentation, tutorials and sample projects for Unity, Unreal and Godot."
     },
     "software": {
       "group": "Development",
       "name": "Software Engineering",
-      "project": "Refactor a small app, test it and publish a versioned changelog.",
       "page": "Software.html",
-      "steps": [
-        "mit-missing-semester",
-        "pro-git",
-        "refactoring-guru",
-        "semantic-versioning"
-      ]
+      "description": "Software development courses, engineering guides and collaborative coding tools."
     },
     "writing": {
       "group": "Development",
       "name": "Technical Writing",
-      "project": "Write a quickstart and have a peer follow it without hints.",
       "page": "categories.html?topic=writing",
-      "steps": [
-        "google-technical-writing",
-        "diataxis",
-        "write-the-docs"
-      ]
+      "description": "Style guides, technical writing courses and frameworks for organizing documentation."
     },
     "ai": {
       "group": "AI & Data",
       "name": "AI & Machine Learning",
-      "project": "Compare two classifiers on held-out data and explain their mistakes.",
       "page": "AI.html",
-      "steps": [
-        "kaggle-python",
-        "google-machine-learning-crash-course",
-        "kaggle-intro-to-machine-learning",
-        "hugging-face-llm-course",
-        "microsoft-generative-ai-for-beginners"
-      ]
+      "description": "Machine learning courses, Python examples and tools for training models."
     },
     "science": {
       "group": "AI & Data",
       "name": "Data Science & Analytics",
-      "project": "Make an interactive dashboard of education or population trends in Pakistan and cite the indicators.",
       "page": "categories.html?topic=science",
-      "steps": [
-        "openintro-statistics",
-        "kaggle-pandas",
-        "world-bank-open-data",
-        "tableau-public"
-      ]
+      "description": "Data analysis notebooks, statistics references and visualization tools."
     },
     "data": {
       "group": "AI & Data",
       "name": "Data Engineering",
-      "project": "Load orders from CSV, deduplicate IDs and check that rerunning a daily sales report preserves totals.",
       "page": "DataEngineering.html",
-      "steps": [
-        "duckdb-csv-reader",
-        "dbt-getting-started",
-        "apache-airflow-tutorials",
-        "data-engineering-zoomcamp"
-      ]
+      "description": "Guides to importing, transforming and scheduling data with DuckDB, dbt and Airflow."
     },
     "db": {
       "group": "AI & Data",
       "name": "Databases",
-      "project": "Model a library and query overdue loans. Compare the plan before and after indexing.",
       "page": "Database.html",
-      "steps": [
-        "sqlbolt",
-        "sqlzoo",
-        "postgresql-exercises",
-        "use-the-index-luke"
-      ]
+      "description": "SQL practice environments, database courses and NoSQL documentation."
     },
     "cloud": {
       "group": "Infrastructure",
       "name": "Cloud & DevOps",
-      "project": "Deploy a container locally with two replicas and observe recovery when one stops.",
       "page": "CloudDevOps.html",
-      "steps": [
-        "docker-container-overview",
-        "docker-get-started",
-        "kubernetes-basics",
-        "prometheus",
-        "grafana-tutorials"
-      ]
+      "description": "Cloud provider guides and tutorials on containers, orchestration and infrastructure automation."
     },
     "system": {
       "group": "Infrastructure",
       "name": "System Design",
-      "project": "Design a URL shortener. Estimate peak load and plan for cache failure.",
       "page": "SystemDesign.html",
-      "steps": [
-        "excalidraw",
-        "system-design-primer",
-        "azure-architecture-patterns",
-        "google-site-reliability-engineering"
-      ]
+      "description": "Architecture patterns, scalability examples and reliability engineering handbooks."
     },
     "cyber": {
       "group": "Infrastructure",
       "name": "Cybersecurity",
-      "project": "Create an account safety checklist covering updates, backups and recovery.",
       "page": "Cyber.html",
-      "steps": [
-        "australian-cyber-security-centre",
-        "cisa-secure-our-world",
-        "eff-surveillance-self-defense",
-        "owasp-cheat-sheet-series"
-      ]
+      "description": "Security labs, web vulnerability references and defensive security guides."
     },
     "blockchain": {
       "group": "Emerging Technologies",
       "name": "Blockchain",
-      "project": "Use simulated accounts to test a voting contract that rejects duplicate votes.",
       "page": "Blockchain.html",
-      "steps": [
-        "ethereum-developer-docs",
-        "solidity-smart-contracts",
-        "solidity-by-example",
-        "remix-ide"
-      ]
+      "description": "Bitcoin papers, Ethereum documentation and Solidity development tools."
     },
     "fintech": {
       "group": "Emerging Technologies",
       "name": "Fintech",
-      "project": "Build a mock payments dashboard and replay duplicate events without double counting.",
       "page": "Fintech.html",
-      "steps": [
-        "gnucash",
-        "stripe-payment-intents",
-        "plaid-quickstart",
-        "stripe-webhooks"
-      ]
+      "description": "Payment API guides, banking integrations and economic datasets."
     },
     "iot": {
       "group": "Emerging Technologies",
       "name": "IoT & Embedded Systems",
-      "project": "Simulate a sensor that turns on a light above a threshold.",
       "page": "categories.html?topic=iot",
-      "steps": [
-        "arduino-docs",
-        "wokwi",
-        "raspberry-pi-projects"
-      ]
+      "description": "Arduino references, circuit simulators and Raspberry Pi projects."
     },
     "robotics": {
       "group": "Emerging Technologies",
       "name": "Robotics",
-      "project": "Simulate a robot navigating around obstacles and record its path.",
       "page": "categories.html?topic=robotics",
-      "steps": [
-        "webots",
-        "modern-robotics",
-        "ros-documentation"
-      ]
+      "description": "ROS documentation, robot simulators and robotics textbooks."
     },
     "design": {
       "group": "Design & Quality",
       "name": "UI/UX & Product Design",
-      "project": "Redesign a university portal as an interactive prototype and test keyboard access.",
       "page": "categories.html?topic=design",
-      "steps": [
-        "laws-of-ux",
-        "material-design",
-        "figma-courses-and-projects",
-        "w3c-accessible-design"
-      ]
+      "description": "Interface design tools, usability principles and platform design guidelines."
     },
     "graphics": {
       "group": "Design & Quality",
       "name": "Computer Graphics",
-      "project": "Render a rotating cube with a custom shader.",
       "page": "categories.html?topic=graphics",
-      "steps": [
-        "3blue1brown",
-        "scratchapixel",
-        "three-js",
-        "the-book-of-shaders"
-      ]
+      "description": "Rendering tutorials, shader examples and 3D modeling tools."
     },
     "testing": {
       "group": "Design & Quality",
       "name": "Software Testing & QA",
-      "project": "Test a form for valid, empty and malformed input, then automate the checks.",
       "page": "categories.html?topic=testing",
-      "steps": [
-        "software-testing-basics",
-        "pytest",
-        "jest",
-        "playwright"
-      ]
+      "description": "Browser automation frameworks, unit testing libraries and API testing guides."
     },
     "git": {
       "group": "Practice & Careers",
       "name": "Open Source & GitHub",
-      "project": "Prepare a documentation correction and review the diff before opening a pull request.",
       "page": "categories.html?topic=git",
-      "steps": [
-        "learn-git-branching",
-        "github-skills",
-        "open-source-guides",
-        "first-contributions"
-      ]
+      "description": "Git references, interactive branching exercises and open source contribution guides."
     },
     "projects": {
       "group": "Practice & Careers",
       "name": "Project Ideas & Practice",
-      "project": "Choose a brief, define three acceptance criteria and publish a demo with a README.",
       "page": "categories.html?topic=projects",
-      "steps": [
-        "app-ideas-collection",
-        "project-based-learning",
-        "frontend-mentor",
-        "build-your-own-x"
-      ]
+      "description": "Design challenges, SQL puzzles and hands-on projects across technology fields."
     },
     "tools": {
       "group": "Resource Library",
       "name": "Developer Tools",
-      "project": "Format sample JSON, test a pattern and diagram the workflow using dummy data.",
       "page": "categories.html?topic=tools",
-      "steps": [
-        "json-editor-online",
-        "regex101",
-        "excalidraw"
-      ]
+      "description": "Online editors, diagramming tools and utilities for checking data and regular expressions."
     },
     "assets": {
       "group": "Resource Library",
       "name": "Design Assets",
-      "project": "Assemble a landing page kit with an attribution and license manifest.",
       "page": "categories.html?topic=assets",
-      "steps": [
-        "google-fonts",
-        "lucide",
-        "undraw"
-      ]
+      "description": "Photos, illustrations, color palettes and game assets with provider licensing details."
     },
     "books": {
       "group": "Resource Library",
       "name": "Programming Books",
-      "project": "Turn one chapter into a runnable example with a short explanation.",
       "page": "categories.html?topic=books",
-      "steps": [
-        "free-programming-books",
-        "eloquent-javascript",
-        "automate-the-boring-stuff-with-python"
-      ]
+      "description": "Online books and reference texts on programming, systems and data analysis."
     },
     "datasets": {
       "group": "Resource Library",
       "name": "APIs & Datasets",
-      "project": "Build a country explorer with source credits and a missing-data state.",
       "page": "categories.html?topic=datasets",
-      "steps": [
-        "jsonplaceholder",
-        "dummyjson",
-        "world-bank-open-data"
-      ]
+      "description": "Public APIs, mock endpoints and datasets for prototyping and analysis."
     },
     "students": {
       "group": "Resource Library",
       "name": "Student Benefits & Opportunities",
-      "project": "Create an application calendar with deadlines, eligibility and required evidence.",
       "page": "categories.html?topic=students",
-      "steps": [
-        "github-student-developer-pack",
-        "jetbrains-student-license",
-        "major-league-hacking",
-        "google-summer-of-code"
-      ]
+      "description": "Student software licenses, cloud credits and developer offers with eligibility details."
     }
   },
   "featured": ["harvard-cs50p","visualgo","spring-academy","figma-courses-and-projects","cisco-cybersecurity","kaggle-intro-to-machine-learning","freecodecamp-python"],
