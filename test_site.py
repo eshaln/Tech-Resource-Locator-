@@ -43,7 +43,7 @@ def validate():
         members = {r["id"] for r in items if key in r["categories"]}
         assert members and c["description"] and c["page"], key
         assert not {"steps", "stages", "project"}.intersection(c)
-    assert (len(items), len(cats)) == (296, 33)
+    assert (len(items), len(cats)) == (297, 33)
     paths = subprocess.check_output(["git", "ls-files", "--cached", "--others",
                                      "--exclude-standard"], text=True).splitlines()
     for f in paths:
@@ -166,7 +166,7 @@ def run(ws, root, data):
     js("q('#filters').reset()")
     assert js("count()") == len(data["resources"])
     go("index.html")
-    assert "296 resources" in js("q('.eyebrow').textContent")
+    assert "297 resources" in js("q('.eyebrow').textContent")
     assert js("q('.shortcuts a') !== null && q('.universal a').getAttribute('href') === 'categories.html'")
     js("q('.universal input').value='Harvard CS50P';q('.universal button').click()")
     for _ in range(100):
