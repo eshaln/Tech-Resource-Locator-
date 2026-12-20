@@ -1,4 +1,4 @@
-/* Shared navigation and learning directory */
+/* Shared navigation and resource directory */
 :root { color-scheme: dark; }
 * { box-sizing: border-box; }
 body { margin: 0; background: #090d16; color: #eff6fc; font: 16px/1.55 Arial, sans-serif; }
@@ -27,13 +27,12 @@ body nav.site {
 .wrap { width: min(1180px,92%); margin: 36px auto 72px; }
 .wrap h2 { margin: 40px 0 18px; font-size: clamp(23px,3vw,30px); }
 .wrap h3 { font-size: 21px; line-height: 1.25; margin: 0; }
-.start, .jumps, .actions, .badges { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
-.start { margin: 0 0 26px; }
+.jumps, .badges { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
 .jumps a { padding: 6px 0; }
 .cards, .fields, #filters {
   display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,320px),1fr)); gap: 18px;
 }
-.entry, .path, #filters, .suggest {
+.entry, #filters, .suggest {
   padding: clamp(16px,2vw,26px); border: 1px solid #304158; background: #162235; border-radius: 14px;
 }
 .entry { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
@@ -56,15 +55,15 @@ body nav.site {
     padding-inline: 6%;
   }
   [data-view="home"] .intro::before {
-    grid-area: 1 / 2 / 4 / 3; align-self: center;
+    grid-area: 1 / 2 / 5 / 3; align-self: center;
     width: 100%; height: auto; aspect-ratio: 27 / 24; margin: 0;
   }
   [data-view="home"] .intro :is(h1,p) { margin-inline: 0; }
 }
 a.entry { text-decoration: none; }
-.entry p, .path p, .hint { margin: 0; color: #c1cfe0; }
+.entry p, .hint { margin: 0; color: #c1cfe0; }
 .entry small, .wrap small { font-size: 14px; color: #b9cbe1; }
-.entry .notice, #memory { color: #ffd785; }
+.entry .notice { color: #ffd785; }
 .badges { gap: 6px; }
 .badges span { font-size: 13px; color: #dae6f6; background: #283951; padding: 4px 9px; border-radius: 6px; }
 .badges [data-price="Completely Free"] { color: #9df6b5; background: #133d2d; }
@@ -72,24 +71,14 @@ a.entry { text-decoration: none; }
 .badges [data-price="Free to Learn"] { color: #ffdf83; }
 .badges [data-price="Student Benefit"] { color: #e3c3ff; }
 .badges [data-price="Paid"] { color: #ffacac; }
-.actions { margin-top: auto; gap: 10px; font-size: 14px; }
-.actions a { margin-right: auto; }
 .wrap button, .primary {
   font: inherit; font-weight: bold; cursor: pointer; padding: 9px 12px; border-radius: 8px;
   border: 1px solid #546985; color: #edf4fd; background: #101b2b; display: inline-block; text-decoration: none;
 }
-.wrap button:hover, .wrap button[aria-pressed=true], .wrap .primary { background: #17623d; border-color: #61d893; color: white; }
+.wrap button:hover, [data-view] .visit, .universal button { background: #17623d; border-color: #61d893; color: white; }
 .wrap summary { cursor: pointer; color: #d8e9fc; padding: 4px 0; }
 .wrap dt { color: #aad2fa; font-weight: bold; }
 .wrap dd { margin: 0 0 8px; }
-.path { margin-top: 24px; }
-.path h2:first-child { margin-top: 0; }
-.path ol { padding-left: 24px; }
-.path li { padding: 10px 0; border-bottom: 1px solid #34455d; }
-.path li div { display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center; margin: 6px 0; }
-.path button { font-size: 14px; }
-.path p { margin-bottom: 16px; }
-progress { width: 100%; accent-color: #54d590; height: 10px; }
 #filters, .fields { grid-template-columns: repeat(auto-fit,minmax(min(100%,220px),1fr)); align-items: end; }
 #filters details { grid-column: 1 / -1; }
 .fields { padding: 14px 0; }
@@ -112,4 +101,23 @@ progress { width: 100%; accent-color: #54d590; height: 10px; }
   .team-member { max-width: 92%; height: auto; }
   .about-card { flex-direction: column; }
   .about-container { width: 92%; height: auto; overflow-wrap: anywhere; }
+}
+
+.universal { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; justify-content: center; }
+.universal input {
+  flex: 1 0 100%; width: 100%; min-width: 0; padding: 16px; font: inherit;
+  background: #090d16; color: white; border: 1px solid #80e7ab; border-radius: 10px;
+}
+.universal input::placeholder { color: #bccce0; }
+.universal .primary { padding: 12px 18px; }
+.shortcuts a { background: #162235; border-radius: 8px; padding: 10px 14px; text-decoration: none; }
+.visit { align-self: flex-start; margin-top: auto; }
+[data-view] .visit:hover, .universal button:hover { background: #207349; }
+.entry strong { color: #b9cbe1; font-size: 15px; }
+#filters button { grid-row: 1; grid-column: -2 / -1; }
+@media (max-width: 1100px) {
+  #filters button { grid-area: auto; }
+}
+@media (min-width: 900px) {
+  .universal { max-width: 660px; margin-right: 24px; justify-content: flex-start; }
 }
