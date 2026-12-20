@@ -437,132 +437,6 @@ footer {
   margin-bottom: 10px;
 }
 
-/* ==========================================================
-   SECTION HEADINGS
-   ========================================================== */
-
-.resources h1, 
-.web-learning h1,
-.software-learning h1, 
-.resource-heading h1 {
-  font-size: 40px;
-  font-weight: bold;
-  text-align: center;
-  color: white;
- 
-}
-.resources h1,
-.web-learning h1,
-.software-learning h1, 
-.resource-heading h1 {
-  margin-top: 40px;
-  margin-bottom: 15px;
-}
-
-.resources p,
-.web-learning p,
-.software-learning p,
-.resource-heading >  p {
-  font-size: 19px;
-  color: #8b949e;
-  text-align: center;
- 
-}
-.web-learning p, 
-.software-learning p { 
-  margin: 0 auto 45px; 
-} 
-
-  .resource-heading > p { 
-    margin: 0 auto 20px; 
-    line-height: 1.5; 
-  }
-/* ==========================================================
-   LEARNING PATHS
-   ========================================================== */
-
-
-.web-p1,
-.software-p1 {
-  max-width: 1200px;
-  margin: 0 auto;
-  
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 25px;
-}
-
-.web-path,
-.software-path {
-  background-color: #1e293b;
-  border-radius: 12px;
-  padding:30px 20px;
-  border: 1px solid #263449;
-
-  transition:
-    transform 0.3s ease,
-    border-color 0.3s ease,
-    background-color 0.3s ease;
-}
-
-.web-path:hover,
-.software-path:hover {
-  transform: translateY(-6px);
-
-  background-color: #243248;
-
-  border-color: #2ea043;
-}
-
-.web-path h1,
-.software-path h1 {
-  font-size: 22px;
-
-  color: #f0f6fc;
-
-  text-align: left;
-}
-.web-path h1{
-  margin-bottom:12px;
-
-}
-.software-path h1 {
-   min-height: 52px; 
-   margin: 12px 0; 
-  }
-
-.web-path p,
-.software-path p {
-  color: #8b949e;
-
-  font-size: 15px;
-
-  text-align: left;
-}
-
-.web-path p {
-   margin: 0;
-   } 
-   
-.software-path p { 
-  margin: 0;
- }
-
-.path-number {
-  display: block;
-
-  margin-bottom: 10px;
-
-  color: #2ea043;
-
-  font-size: 14px;
-
-  font-weight: bold;
-
-  letter-spacing: 2px;
-
-
-}
 
 
 
@@ -949,7 +823,6 @@ footer {
 .platforms-main,
 .platforms-section,
 .platform-section,
-.path,
 .resources,
 .support-section,
 .guide-section {
@@ -971,67 +844,6 @@ footer {
   margin-bottom: 40px;
   text-align: center;
   color: #94a3b8;
-}
-
-/* ==========================================================
-  LEARNING PATH GRID (STEP CARDS)
-   ========================================================== */
-.path-grid {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 25px;
-}
-
-.path-step,
-.path-card {
-  flex: 0 1 calc(33.333% - 18px);
-  min-width: 280px;
-  background-color: #1e293b;
-  color: #ffffff;
-  padding: 30px 25px;
-  border-radius: 10px;
-  border: 1px solid #263449;
-  transition:
-    transform 0.3s ease,
-    box-shadow 0.3s ease,
-    background-color 0.3s ease,
-    border-color 0.3s ease;
-}
-
-.path-step:hover,
-.path-card:hover {
-  background-color: #243248;
-  border-color: #2ea043;
-  transform: translateY(-5px);
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
-}
-
-.step-number,
-.path-number {
-  display: block;
-  font-size: 14px;
-  font-weight: 700;
-  letter-spacing: 2px;
-  text-align: left;
-  margin-bottom: 10px;
-  color: #2ea043;
-}
-
-.step-title,
-.path-title {
-  font-size: 20px;
-  font-weight: 700;
-  text-align: left;
-  margin-bottom: 12px;
-}
-
-.step-description,
-.path-desc {
-  font-size: 14px;
-  text-align: left;
-  color: #d1d5db;
-  line-height: 1.5;
 }
 
 /* ==========================================================
@@ -1437,7 +1249,6 @@ nav {
    GENERAL SECTIONS
 ========================= */
 
-.learning-path,
 .resources-section,
 .support-section,
 .guide-section {
@@ -1458,59 +1269,6 @@ nav {
   text-align: center;
   color: #8b949e;
   font-size: 17px;
-  background-color: transparent;
-}
-
-/* =========================
-   LEARNING PATH
-========================= */
-
-.path-grid {
-  max-width: 1200px;
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 25px;
-}
-
-.path-card {
-  background-color: #1e293b;
-  padding: 30px 25px;
-  border-radius: 12px;
-  border: 1px solid #263449;
-
-  transition:
-    transform 0.3s ease,
-    border-color 0.3s ease,
-    background-color 0.3s ease;
-}
-
-.path-card:hover {
-  transform: translateY(-6px);
-  background-color: #243248;
-  border-color: #2ea043;
-}
-
-.path-number {
-  display: block;
-  margin-bottom: 20px;
-  color: #2ea043;
-  font-size: 14px;
-  font-weight: bold;
-  letter-spacing: 2px;
-  background-color: transparent;
-}
-
-.path-card h3 {
-  font-size: 22px;
-  margin-bottom: 12px;
-  color: #f0f6fc;
-  background-color: transparent;
-}
-
-.path-card p {
-  color: #8b949e;
-  font-size: 15px;
   background-color: transparent;
 }
 
@@ -1750,10 +1508,6 @@ nav {
     padding: 20px 40px;
   }
 
-  .path-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
   .resource-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -1792,7 +1546,6 @@ nav {
     font-size: 16px;
   }
 
-  .path-grid,
   .resource-grid,
   .support-grid {
     grid-template-columns: 1fr;
